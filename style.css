@@ -1,0 +1,150 @@
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-image: radial-gradient(ellipse at top left, rgba(98, 91, 246, 0.045), transparent 34rem);
+}
+
+.shadow-card {
+  box-shadow: 0 4px 18px rgba(27, 38, 67, 0.035);
+}
+
+.kpi-card,
+.chart-card {
+  min-width: 0;
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(27, 38, 67, 0.035);
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.kpi-card {
+  padding: 1.25rem;
+}
+
+.kpi-card:hover,
+.chart-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(27, 38, 67, 0.075);
+}
+
+.kpi-icon {
+  display: inline-flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.85rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.filter-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: #647087;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.filter-select {
+  width: 100%;
+  min-height: 2.75rem;
+  appearance: none;
+  border: 1px solid #e5e9f1;
+  border-radius: 0.7rem;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 24 24' stroke='%23778198' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-position: right 0.8rem center;
+  background-repeat: no-repeat;
+  padding: 0.65rem 2.4rem 0.65rem 0.8rem;
+  color: #263248;
+  font-size: 0.8125rem;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.filter-select:focus {
+  border-color: #8d87ff;
+  box-shadow: 0 0 0 3px rgba(98, 91, 246, 0.12);
+}
+
+.chart-card {
+  padding: 1.1rem;
+}
+
+.chart-heading {
+  display: flex;
+  min-height: 2.5rem;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.chart-heading h2 {
+  color: #1d273b;
+  font-family: Manrope, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.chart-heading p {
+  margin-top: 0.25rem;
+  color: #8a93a6;
+  font-size: 0.72rem;
+}
+
+.chart-tag {
+  flex: none;
+  border-radius: 999px;
+  background: #f3f2ff;
+  padding: 0.35rem 0.65rem;
+  color: #625bf6;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.chart-wrap {
+  position: relative;
+  height: 255px;
+  margin-top: 1.15rem;
+}
+
+.chart-wrap-tall {
+  height: 310px;
+}
+
+@media (min-width: 640px) {
+  .kpi-card {
+    padding: 1.35rem;
+  }
+
+  .chart-card {
+    padding: 1.35rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .chart-wrap {
+    height: 230px;
+  }
+
+  .chart-wrap-tall {
+    height: 275px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
